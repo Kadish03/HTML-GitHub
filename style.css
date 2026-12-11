@@ -1,0 +1,16 @@
+#nav{
+height: 60px;
+background-color: #0f1111;
+}
+#logo{
+    color:orange;
+    font-size: 25px;
+    margin-right: 200px;
+}
+a{
+    color: white;
+    margin-right: 200px;
+}
+button{
+    color: orange;
+}
